@@ -7,6 +7,11 @@
     package = pkgs-unstable.antigravity-cli;
   };
 
+  programs.opencode = {
+    enable = true;
+    enableMcpIntegration = true;
+  };
+
   home.packages = with pkgs; [
   ];
 }

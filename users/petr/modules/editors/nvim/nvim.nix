@@ -105,8 +105,6 @@ in
 
           lazydev-nvim
           cmp-spell
-          # codeium-nvim
-          neocodeium
           conform-nvim
 
           telescope-nvim

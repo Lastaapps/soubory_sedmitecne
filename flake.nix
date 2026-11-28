@@ -68,12 +68,6 @@
       url = "github:iurimateus/luasnip-latex-snippets.nvim";
       flake = false;
     };
-    nvimPlugin-monkoose-neocodeium = {
-      # Input "lua require" checks fail for the plugin
-      url = "github:monkoose/neocodeium/c04e74f4ad09ecb5803f0c5457bb9defa8a0700e";
-      # url = "github:monkoose/neocodeium";
-      flake = false;
-    };
     nvimPlugin-nanotee-sqls-nvim = {
       url = "github:nanotee/sqls.nvim";
       flake = false;
@@ -198,8 +192,6 @@
                         "luasnip-latex-snippets.nvim"
                       ).overrideAttrs
                         { nvimRequireCheck = [ "luasnip-latex-snippets" ]; };
-
-                    neocodeium = customVimPlugin prev inputs.nvimPlugin-monkoose-neocodeium "monkoose" "neocodeium";
 
                     sqls-nvim = customVimPlugin prev inputs.nvimPlugin-nanotee-sqls-nvim "nanotee" "sqls.nvim";
 

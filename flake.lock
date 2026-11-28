@@ -648,23 +648,6 @@
         "type": "github"
       }
     },
-    "nvimPlugin-monkoose-neocodeium": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1778488469,
-        "narHash": "sha256-bRorNA/+x6d2+TcXcNeTb6ueuWGtfATUQK2oPFO5gN4=",
-        "owner": "monkoose",
-        "repo": "neocodeium",
-        "rev": "c04e74f4ad09ecb5803f0c5457bb9defa8a0700e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "monkoose",
-        "repo": "neocodeium",
-        "rev": "c04e74f4ad09ecb5803f0c5457bb9defa8a0700e",
-        "type": "github"
-      }
-    },
     "nvimPlugin-nanotee-sqls-nvim": {
       "flake": false,
       "locked": {
@@ -767,7 +750,6 @@
         "nvimPlugin-amitds1997-remote-nvim-nvim": "nvimPlugin-amitds1997-remote-nvim-nvim",
         "nvimPlugin-cyberdream-nvim": "nvimPlugin-cyberdream-nvim",
         "nvimPlugin-iurimateus-luasnip-latex-snippets-nvim": "nvimPlugin-iurimateus-luasnip-latex-snippets-nvim",
-        "nvimPlugin-monkoose-neocodeium": "nvimPlugin-monkoose-neocodeium",
         "nvimPlugin-nanotee-sqls-nvim": "nvimPlugin-nanotee-sqls-nvim",
         "nvimPlugin-noctis-high-contrast-nvim": "nvimPlugin-noctis-high-contrast-nvim",
         "nvimPlugin-rayx-lsp-signature-nvim": "nvimPlugin-rayx-lsp-signature-nvim",

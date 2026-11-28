@@ -7,6 +7,7 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+  "diff_view_style": "unified",
   "title_bar": {
     "show_menus": false,
     "show_branch_status_icon": false
@@ -19,6 +20,9 @@
   "code_lens": "on",
   "show_whitespaces": "trailing",
   "agent_servers": {
+    "opencode": {
+      "type": "registry"
+    },
     "antigravity-acp": {
       "default_config_options": {
         "model": "gemini-3.6-flash-medium"
@@ -65,7 +69,7 @@
       "effort": "medium",
       "enable_thinking": true,
       "provider": "google",
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3.8-flash",
     },
     "model_parameters": [],
   },

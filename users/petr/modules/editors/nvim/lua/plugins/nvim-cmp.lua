@@ -121,11 +121,5 @@ return {
                 { name = 'cmdline' }
             })
         })
-
-        -- dismiss neocodeium suggestions
-        cmp.event:on("menu_opened", function()
-            local neocodeium = require("neocodeium")
-            neocodeium.clear()
-        end)
     end,
 }
