@@ -12,9 +12,9 @@
     nixpkgs-master.url = "nixpkgs/master";
 
     # Also update home.stateVersion bellow in the file
-    nixpkgs-stable.url = "nixpkgs/nixos-26.05";
+    nixpkgs-stable.url = "nixpkgs/nixos-26.11";
     home-manager-stable = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs-stable";
     };
 
@@ -165,7 +165,7 @@
 
           modules = [
             {
-              home.stateVersion = "26.05";
+              home.stateVersion = "26.11";
             }
             ./users/petr/home.nix
             {

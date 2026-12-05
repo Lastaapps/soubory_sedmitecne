@@ -1,10 +1,9 @@
-{ pkgs, pkgs-unstable, ... }:
+{ pkgs, ... }:
 
 {
   programs.antigravity-cli = {
     enable = true;
     enableMcpIntegration = true;
-    package = pkgs-unstable.antigravity-cli;
   };
 
   programs.opencode = {

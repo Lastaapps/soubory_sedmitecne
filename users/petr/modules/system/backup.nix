@@ -1,77 +1,72 @@
 let
   mkBorgBackup = sourceDirs: {
-    location = {
+    settings = {
       repositories = [
         "/mnt/data/Backup/BorgRepo"
         "ssh://pi4/raid/backups/MSI_BorgRepo"
       ];
-      sourceDirectories = sourceDirs;
-      extraConfig = {
-        exclude_patterns = [
-          "*/.bloop"
-          "*/.build"
-          "*/_build"
-          "*/build"
-          "*/BuildTools"
-          "*/*.db*"
-          "*/generator/testdata"
-          "*/.git"
-          "*/.gradle"
-          "*/.kotlin"
-          "*/*log*"
-          "*/logs"
-          "*/mcaselector"
-          "*/node_modules"
-          "*/PID"
-          "*/pid_data"
-          "*/petalinux"
-          "*/__pycache__"
-          "*/server_backup"
-          "*/Servers/*/bundler"
-          "*/Servers/*/libraries"
-          "*/Servers/*/versions"
-          "*/.stack-work"
-          "*/.stfolder"
-          "*/.sync"
-          "*/target"
-          "*/.thumbnails"
-          "*/uni*"
-          "*/.venv*"
-          "*/venv*"
-          "*/precomputed"
-          "*/runs"
-          "*/backup"
-          "*/Blackmagic Camera"
-          "*/graphs_store"
-          "*/benchmarks"
-        ];
-      };
-    };
-    storage = {
-      extraConfig = {
-        compression = "zstd,9";
-      };
+      source_directories = sourceDirs;
+      exclude_patterns = [
+        "*/.bloop"
+        "*/.build"
+        "*/_build"
+        "*/build"
+        "*/BuildTools"
+        "*/*.db*"
+        "*/generator/testdata"
+        "*/.git"
+        "*/.gradle"
+        "*/.kotlin"
+        "*/*log*"
+        "*/logs"
+        "*/mcaselector"
+        "*/node_modules"
+        "*/PID"
+        "*/pid_data"
+        "*/petalinux"
+        "*/__pycache__"
+        "*/server_backup"
+        "*/Servers/*/bundler"
+        "*/Servers/*/libraries"
+        "*/Servers/*/versions"
+        "*/.stack-work"
+        "*/.stfolder"
+        "*/.sync"
+        "*/target"
+        "*/.thumbnails"
+        "*/uni*"
+        "*/.venv*"
+        "*/venv*"
+        "*/precomputed"
+        "*/runs"
+        "*/backup"
+        "*/Blackmagic Camera"
+        "*/graphs_store"
+        "*/benchmarks"
+      ];
+      storage = { };
+      compression = "zstd,9";
       # TODO build scrip that creates this temporarily from user input
-      encryptionPasscommand = "cat /home/petr/borgmatic_password";
+      encryption_passcommand = "cat /home/petr/borgmatic_password";
+      retention = {
+        keep_monthly = 1;
+        keep_yearly = 4;
+      };
+      consistency.checks = [
+        {
+          name = "repository";
+          frequency = "1 months";
+        }
+        {
+          name = "archives";
+          frequency = "1 months";
+        }
+        {
+          name = "data";
+          frequency = "1 years";
+        }
+      ];
     };
-    retention = {
-      keepMonthly = 1;
-      keepYearly = 4;
-    };
-    consistency.checks = [
-      {
-        name = "repository";
-        frequency = "1 months";
-      }
-      {
-        name = "archives";
-        frequency = "1 months";
-      }
-      {
-        name = "data";
-        frequency = "1 years";
-      }
-    ];
   };
 in
 {

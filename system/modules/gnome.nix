@@ -12,7 +12,6 @@
     gnome-contacts
     gnome-text-editor
     gnome-font-viewer
-    gnome-photos
     gnome-tour
     gnome-weather
 
