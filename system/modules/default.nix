@@ -15,6 +15,7 @@
     ./printers.nix
     ./programs.nix
     ./shells.nix
+    ./secrets.nix
     ./sound.nix
     ./syncthing.nix
     ./users.nix
