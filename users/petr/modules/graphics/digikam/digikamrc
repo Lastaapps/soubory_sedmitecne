@@ -44,6 +44,7 @@ Preview Load Full Image Size=false
 Preview Magnifier Size=150
 Preview Magnifier Zoom Factor=1.5
 Preview Overlay=false
+Preview Pan Icon Widget=true
 Preview Scale Fit To Window=false
 Preview Show Icons=true
 Rating Filter Condition=0
@@ -92,10 +93,10 @@ TreeView Font=Cantarell,11,-1,5,400,0,0,0,0,0,0,0,0,0,0,1,,0,0
 Update Type=0
 
 [AlbumFolderView Sidebar]
-CurrentIndex=389
-Expansion=0,117,144,148,149,150,121,123,141,124,126,129,130,133,138,147,299,136,125,300,305,301,378,365,367,383,384,386,389,369,118,119,120,122,128,131,132,139,140,142,143,-2,151,163,187,194,196,198,265,279,280,286,-3,1,26,91,43,93,94,95,96,97,98,99,100,101,102,103,104,11,28,298,10,110,112,114,44,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,105,107,-4
+CurrentIndex=395
+Expansion=0,117,144,148,149,150,121,123,141,124,126,129,130,133,138,147,299,136,125,300,305,301,365,367,383,384,386,389,395,369,118,119,120,122,128,131,132,139,140,142,143,-4,151,163,187,194,196,198,265,279,280,286,-2,1,26,91,43,93,94,95,96,97,98,99,100,101,102,103,104,11,28,298,10,110,112,114,44,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,105,107,-3
 RestoreChecked=false
-Selection=389
+Selection=395
 SortColumn=0
 SortOrder=0
 
@@ -126,11 +127,11 @@ All Sync XMP Date=true
 All XMP Edit Page=6
 
 [Autotags Settings]
-AlbumComboBox-Checked=130,316,118,121,324,79,93,358,78,122,47,59,88,67,58,286,28,346,63,1,123,352,298,138,98,86,313,62,52,96,99,378,299,-4,323,320,342,97,51,117,129,365,385,60,265,369,73,53,315,119,43,50,55,147,359,357,120,148,354,85,72,133,131,76,321,379,301,351,139,104,163,198,128,107,387,46,344,141,80,305,10,194,310,77,91,114,361,386,45,49,70,11,345,388,279,363,317,74,314,112,54,68,309,318,126,349,196,343,71,82,-3,380,100,69,48,187,56,66,101,105,322,150,64,353,81,103,44,383,89,125,381,75,350,94,300,-2,140,348,306,319,356,142,132,65,61,110,367,308,312,26,280,95,57,84,136,151,347,144,384,83,92,149,143,102,355,124,87
+AlbumComboBox-Checked=357,77,44,384,52,323,387,105,390,133,119,151,81,314,309,85,380,265,138,78,103,312,194,308,47,148,102,353,112,389,79,10,107,139,63,70,75,46,124,187,76,319,59,123,363,28,347,125,385,120,345,132,359,196,163,129,365,128,395,104,386,299,74,130,92,110,317,71,88,99,343,55,394,352,279,80,354,26,117,100,313,65,93,49,150,91,45,131,61,198,67,349,141,147,56,379,69,142,-2,346,66,149,361,-4,87,48,122,300,391,321,144,118,342,306,62,96,320,286,98,348,388,316,136,73,101,315,280,301,53,-3,310,351,322,57,60,121,89,383,140,95,83,64,298,393,43,68,72,97,84,356,1,11,126,355,86,305,369,367,344,114,51,358,58,50,350,318,54,381,94,82,143
 AlbumComboBox-CurrentIndex=-4
 AlbumComboBox-Expansion=117,151,1
 AlbumComboBox-RestoreChecked=true
-AlbumComboBox-Selection=117,-4
+AlbumComboBox-Selection=151
 AlbumComboBox-SortColumn=0
 AlbumComboBox-SortOrder=0
 AlbumTypeEntry=0
@@ -144,7 +145,7 @@ TagComboBox-Checked=
 TagComboBox-CurrentIndex=4
 TagComboBox-Expansion=117,151
 TagComboBox-RestoreChecked=true
-TagComboBox-Selection=4
+TagComboBox-Selection=111,4
 TagComboBox-SortColumn=0
 TagComboBox-SortOrder=0
 UseWholeAlbumsEntry=false
@@ -283,7 +284,7 @@ ColorName_white=White
 ColorName_yellow=Yellow
 
 [CoreDB Settings]
-Recently Used Tags=379,70,36,382,372,504,71,369,673,612
+Recently Used Tags=696,695,382,698,363,31,369,665,612,71
 
 [DMetadata Settings]
 readingAllTags=false
@@ -1021,7 +1022,7 @@ tagPaths=1
 
 [Database Settings]
 Database Connectoptions=
-Database Encrypted Password=AwK9vb0=
+Database Encrypted Password=AwIFBQU=
 Database Hostname=
 Database Name=/home/petr/Pictures/
 Database Name Face=/home/petr/Pictures/
@@ -1049,7 +1050,7 @@ SortOrder=0
 1920x1080 screen: Window-Maximized=true
 
 [Digikam Left Sidebar]
-ActiveTab=0
+ActiveTab=8
 Minimized=false
 RestoreSize=-1
 
@@ -1226,11 +1227,11 @@ Detection Accuracy=0.7
 Use Yolo V3=false
 
 [Face Management Settings]
-AlbumComboBox-Checked=130,316,118,121,324,79,93,358,78,122,47,59,88,67,58,28,346,63,1,123,352,298,138,98,86,62,52,96,99,378,299,-4,323,320,342,97,51,117,129,365,385,60,369,73,53,315,119,43,50,55,147,359,357,120,148,354,85,72,133,131,76,321,379,301,351,139,104,128,107,387,46,344,141,80,305,10,77,91,114,361,386,45,49,70,11,345,317,74,314,112,54,68,309,318,126,349,343,71,82,-3,380,100,69,48,56,66,101,105,322,150,64,353,81,103,44,383,89,125,381,75,350,94,300,-2,140,348,319,356,142,132,65,61,110,367,95,26,57,84,136,347,144,384,83,92,149,143,102,355,124,87
+AlbumComboBox-Checked=357,77,44,384,52,323,387,105,390,133,119,81,314,309,85,380,138,78,103,47,148,102,353,112,389,79,10,107,139,63,70,75,46,124,76,319,59,123,28,347,125,385,120,132,345,359,129,365,128,395,104,386,299,74,130,92,110,317,71,88,99,343,55,394,352,80,354,26,117,100,65,93,49,150,91,45,131,61,67,349,141,147,56,379,69,142,-2,346,66,149,361,-4,87,48,122,300,391,321,144,118,342,62,96,320,98,348,316,136,73,101,315,301,53,-3,351,322,57,60,121,89,383,140,95,83,64,298,393,43,68,72,97,84,356,1,11,126,355,86,305,369,367,344,114,51,358,58,50,350,318,54,381,94,82,143
 AlbumComboBox-CurrentIndex=346
 AlbumComboBox-Expansion=1,117
 AlbumComboBox-RestoreChecked=true
-AlbumComboBox-Selection=346,117
+AlbumComboBox-Selection=151,346
 AlbumComboBox-SortColumn=0
 AlbumComboBox-SortOrder=1
 AlbumTypeEntry=0
@@ -1241,6 +1242,8 @@ Face Detection Model=0
 Face Detection Size=3
 Face Recognition Accuracy=6
 Face Recognition Model=0
+Face Scan All File Types=true
+Face Scan File Types=
 Face Scan Main Task=Detect
 Face Scan Task=0
 Face Use Full CPU=true
@@ -1248,7 +1251,7 @@ TagComboBox-Checked=
 TagComboBox-CurrentIndex=4
 TagComboBox-Expansion=117,151
 TagComboBox-RestoreChecked=true
-TagComboBox-Selection=4
+TagComboBox-Selection=111,4
 TagComboBox-SortColumn=0
 TagComboBox-SortOrder=0
 Use Full CPU=false
@@ -1257,10 +1260,10 @@ UseWholeTagsEntry=false
 
 [Find Duplicates View]
 AlbumComboBox-Checked=
-AlbumComboBox-CurrentIndex=117
+AlbumComboBox-CurrentIndex=151
 AlbumComboBox-Expansion=
 AlbumComboBox-RestoreChecked=true
-AlbumComboBox-Selection=117
+AlbumComboBox-Selection=151
 AlbumComboBox-SortColumn=0
 AlbumComboBox-SortOrder=0
 AlbumTypeEntry=0
@@ -1271,10 +1274,10 @@ Last search album tag relation=0
 Last search results restriction=0
 Lower bound for minimum similarity=40
 TagComboBox-Checked=
-TagComboBox-CurrentIndex=4
+TagComboBox-CurrentIndex=111
 TagComboBox-Expansion=
 TagComboBox-RestoreChecked=true
-TagComboBox-Selection=4
+TagComboBox-Selection=111
 TagComboBox-SortColumn=0
 TagComboBox-SortOrder=0
 UseWholeAlbumsEntry=false
@@ -1301,7 +1304,7 @@ AlbumComboBox-Checked=
 AlbumComboBox-CurrentIndex=1
 AlbumComboBox-Expansion=1
 AlbumComboBox-RestoreChecked=true
-AlbumComboBox-Selection=117,1
+AlbumComboBox-Selection=151,1
 AlbumComboBox-SortColumn=0
 AlbumComboBox-SortOrder=0
 UseWholeAlbumsEntry=true
@@ -1396,7 +1399,7 @@ AlbumComboBox-Checked=
 AlbumComboBox-CurrentIndex=1
 AlbumComboBox-Expansion=1
 AlbumComboBox-RestoreChecked=true
-AlbumComboBox-Selection=117,1
+AlbumComboBox-Selection=151,1
 AlbumComboBox-SortColumn=0
 AlbumComboBox-SortOrder=0
 AlbumTypeEntry=0
@@ -1421,7 +1424,7 @@ TagComboBox-Checked=
 TagComboBox-CurrentIndex=4
 TagComboBox-Expansion=117,151
 TagComboBox-RestoreChecked=true
-TagComboBox-Selection=4
+TagComboBox-Selection=111,4
 TagComboBox-SortColumn=0
 TagComboBox-SortOrder=0
 UseWholeAlbumsEntry=true
@@ -1865,7 +1868,7 @@ Version Properties Tab=versions
 Version Properties View Mode=2
 
 [MainWindow]
-InitialAlbumID=389
+InitialAlbumID=134218424
 SplitterState=AAAA/wAAAAEAAAADAAABfwAAA/QAAAHJAf////8AAAAAAQE=
 ThumbbarState=AAAA/wAAAAD9AAAAAQAAAAIAAAP0AAAApPwBAAAAAfsAAAAmAG0AYQBpAG4AdwBpAG4AZABvAHcAXwB0AGgAdQBtAGIAYgBhAHIIAAAAAAAAA/QAAABXAP///wAAA/QAAAOVAAAABAAAAAQAAAAIAAAACPwAAAAA
 
@@ -1959,11 +1962,11 @@ CaseSensitive=0
 HelpBoxNotifSeen=true
 
 [People Sidebar]
-CurrentIndex=7
-Expansion=4,7,5,6,539,470,70,407,56,653,262,489,633,254,611,382,45,554,197,586,557,59,331,652,57,64,657,477,377,190,397,544,66,400,288,203,550,353,71,286,357,65,359,553,418,555,612,243,206,205,517,73,656,228,476,69,370,432,105,195,306,404,411,435,609,621,667,492,302,322,616,41,402,440,292,436,618,60,304,385,49,99,619,337,570,563,62,644,323,83,44,463,651,210,450,589,587,94,623,225,649,668,242,310,211,199,97,478,109,76,53,39,85,588,308,409,405,91,622,61,408,74,345,283,79,508,358,355,394,98,512,101,437,280,72,546,37,650,229,398,372,634,530,202,579,364,58,591,287,381,93,33,35,36,204,303,264,34,75,78,352,663,552,430,297,42,38,196,87,401,504,63,86,654,346,486,451,392,390,595,522,490,356,584,369,285,648,597,396,240,193,556,585,80,438,215,311,493,485,284,31,371,461,637,340,300,363
+CurrentIndex=696
+Expansion=4,7,5,6,632,539,470,70,407,56,653,262,489,633,254,611,382,45,554,197,586,557,59,344,331,652,57,64,657,477,377,190,397,544,66,400,288,203,550,680,353,71,286,357,65,359,553,418,555,612,243,206,205,517,73,656,228,476,69,370,432,105,195,306,404,411,435,609,621,667,695,492,292,302,322,616,41,402,440,436,618,60,304,385,49,99,619,686,337,500,570,563,62,644,323,83,44,463,651,665,210,450,589,587,94,623,291,225,649,668,242,310,211,199,97,478,109,76,53,39,85,588,308,409,405,91,622,61,217,408,74,345,283,79,508,358,355,394,98,512,101,437,280,72,546,37,650,229,398,372,634,530,202,579,364,58,591,287,381,93,33,35,36,204,303,264,34,75,78,352,663,552,430,297,42,38,196,87,401,504,63,86,654,346,486,691,451,392,390,595,696,522,490,356,584,369,285,648,597,396,240,193,556,585,80,438,215,311,687,493,485,284,31,371,461,637,340,300,363
 FaceScanWidgetExpanded=true
 RestoreChecked=false
-Selection=7
+Selection=696
 SortColumn=0
 SortOrder=0
 
@@ -1986,10 +1989,10 @@ CaseSensitive=0
 
 [Select Reference]
 AlbumComboBox-Checked=
-AlbumComboBox-CurrentIndex=117
+AlbumComboBox-CurrentIndex=151
 AlbumComboBox-Expansion=
 AlbumComboBox-RestoreChecked=true
-AlbumComboBox-Selection=117
+AlbumComboBox-Selection=151
 AlbumComboBox-SortColumn=0
 AlbumComboBox-SortOrder=0
 UseWholeAlbumsEntry=false
@@ -2015,7 +2018,7 @@ AlbumComboBox-Checked=
 AlbumComboBox-CurrentIndex=1
 AlbumComboBox-Expansion=1
 AlbumComboBox-RestoreChecked=true
-AlbumComboBox-Selection=117,1
+AlbumComboBox-Selection=151,1
 AlbumComboBox-SortColumn=0
 AlbumComboBox-SortOrder=0
 UseWholeAlbumsEntry=true
@@ -2176,7 +2179,7 @@ CaseSensitive=0
 [TrashView]
 TrashViewColumn_0=100
 TrashViewColumn_1=100
-TrashViewColumn_2=100
+TrashViewColumn_2=810
 
 [Versioning Settings]
 Auto-Save When Closing Editor=false
