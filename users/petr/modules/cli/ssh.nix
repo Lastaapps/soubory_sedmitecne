@@ -17,56 +17,40 @@
         forwardAgent = false;
         addKeysToAgent = "yes";
         compression = true;
+        identityAgent = "~/.bitwarden-ssh-agent.sock";
       };
       "pi4" = {
         hostname = "lastope2.sh.cvut.cz";
         user = "admin";
-        identityFile = "/home/petr/.ssh/pi4";
+        identityFile = "/home/petr/.ssh/pi4.pub";
         port = 56943;
       };
       "pi4-wg" = {
         hostname = "10.42.69.12";
         user = "admin";
-        identityFile = "/home/petr/.ssh/pi4";
+        identityFile = "/home/petr/.ssh/pi4.pub";
         port = 56943;
       };
       "asus" = {
         hostname = "192.168.1.1";
         user = "root";
-        identityFile = "/home/petr/.ssh/asus_router";
+        identityFile = "/home/petr/.ssh/asus_router.pub";
       };
       "github.com" = {
         hostname = "github.com";
         user = "git";
-        identityFile = "/home/petr/.ssh/github";
+        identityFile = "/home/petr/.ssh/github.pub";
       };
       "gitlab.fit.cvut.cz" = {
         hostname = "gitlab.fit.cvut.cz";
         user = "lastope2";
-        identityFile = "/home/petr/.ssh/gitlab_fit";
+        identityFile = "/home/petr/.ssh/gitlab_fit.pub";
       };
       "git.sh.cvut.cz" = {
         hostname = "git.sh.cvut.cz";
         user = "lastope2";
-        identityFile = "/home/petr/.ssh/gitlab_sh";
+        identityFile = "/home/petr/.ssh/gitlab_sh.pub";
       };
-      "oli" = {
-        hostname = "10.10.48.90";
-        user = "lastope2";
-        identityFile = "/home/petr/.ssh/ni-oli";
-      };
-      "zybo" = {
-        hostname = "10.10.51.194";
-        user = "petalinux";
-        identityFile = "/home/petr/.ssh/ni-oli";
-      };
-      # "fray" = {
-      #   hostname = "fray1.fit.cvut.cz";
-      #   user = "lastope2";
-      #   # these two keys are not available in the Nix config
-      #   hostKeyAlgorithms = [ "+ssh-rsa" ];
-      #   publicAcceptedKeyTypes = [ "+ssh-rsa" ];
-      # };
     };
   };
 }
