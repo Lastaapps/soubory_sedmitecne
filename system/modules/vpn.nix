@@ -8,7 +8,7 @@
 
   networking.wg-quick = {
     interfaces = {
-      moje = {
+      wg-msi = {
         address = [
           "10.42.69.14/32"
         ];
@@ -20,6 +20,7 @@
               "10.42.69.0/24"
             ];
             endpoint = "lastope2.sh.cvut.cz:51821";
+            persistentKeepalive = 25;
           }
         ];
       };

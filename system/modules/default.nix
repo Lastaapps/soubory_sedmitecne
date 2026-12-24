@@ -14,6 +14,7 @@
     ./locale_keyboard.nix
     ./printers.nix
     ./programs.nix
+    ./prometheus.nix
     ./shells.nix
     ./secrets.nix
     ./sound.nix
