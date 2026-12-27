@@ -1,8 +1,22 @@
-{ config, pkgs, ... }:
+{
+  config,
+  pkgs,
+  lib,
+  ...
+}:
 let
   # TODO move to global config somehow
   promListenAddress = "10.42.69.14";
   promInterface = "wg-msi";
+  promWgServiceName = "wg-quick-${promInterface}.service";
+
+  # Waits before WireGuard creates an interface to bind to
+  configureSystemd = name: {
+    "prometheus-${name}" = {
+      after = [ promWgServiceName ];
+      bindsTo = [ promWgServiceName ];
+    };
+  };
 in
 {
   networking.firewall.interfaces."${promInterface}".allowedTCPPorts = [
@@ -10,6 +24,14 @@ in
     9001
     9002
   ];
+
+  systemd.services = lib.mergeAttrsList (
+    map configureSystemd [
+      "node-exporter"
+      # "nvidia-gpu-exporter"
+      "smartctl-exporter"
+    ]
+  );
 
   services.prometheus.exporters = {
     node = {
