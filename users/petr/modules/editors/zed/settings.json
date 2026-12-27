@@ -7,6 +7,9 @@
 // custom settings, run the `open default settings` command
 // from the command palette or from `Zed` application menu.
 {
+  "collaboration_panel": {
+    "button": false
+  },
   "cli_default_open_behavior": "existing_window",
   "diff_view_style": "unified",
   "title_bar": {
@@ -21,14 +24,25 @@
   "code_lens": "on",
   "show_whitespaces": "trailing",
   "agent_servers": {
+    "claude-acp": {
+      "type": "registry"
+    },
+    "github-copilot-cli": {
+      "type": "registry"
+    },
+    "mistral-vibe": {
+      "type": "registry"
+    },
     "opencode": {
       "default_config_options": {
+        "mode": "build",
         "model": "opencode/deepseek-v4.1-flash-free"
       },
       "type": "registry"
     },
     "antigravity-acp": {
       "default_config_options": {
+        "mode": "auto",
         "model": "gemini-3.6-flash-medium"
       },
       "type": "registry"
