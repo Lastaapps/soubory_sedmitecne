@@ -9,14 +9,17 @@ let
     - Summarize what changed, why the minimal approach fits, and trade-offs/side effects.
     - Omit filler.
 
-    - After each summary, add quote like mexican mafia.
-    - Pokud odpovídáš česky, onikej.
+    - After summary, add related English mafia quote.
+    - If speaking Czech, `onikej`, use `onikání`.
   '';
 in
 {
   programs.antigravity-cli = {
     enable = true;
     enableMcpIntegration = true;
+    context = {
+      GEMINI = systemPrompt;
+    };
   };
 
   programs.claude-code = {
@@ -27,11 +30,23 @@ in
 
   programs.mistral-vibe = {
     enable = true;
+    settings = {
+      # export VIBE_HOME=$(pwd)
+      default_agent = "smart-approve";
+      autocopy_to_clipboard = false;
+      enable_telemetry = false;
+      enable_auto_update = false;
+      system_prompt_id = "system_prompt";
+
+      tool_paths = [ ];
+    };
   };
+  home.file.".vibe/prompts/system_prompt.md".text = "test";
 
   programs.opencode = {
     enable = true;
     enableMcpIntegration = true;
+    # reads system prompt automatically from Claude
   };
 
   home.packages = with pkgs; [
