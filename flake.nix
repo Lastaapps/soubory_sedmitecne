@@ -42,6 +42,12 @@
 
     just-another-music-player = {
       url = "github:2latemc/JustAnotherMusicClient/v1.3.2";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
+    };
+
+    omp = {
+      url = "github:can1357/oh-my-pi/nix-release";
+      inputs.nixpkgs.follows = "nixpkgs-stable";
     };
 
     # polymc.url = "github:PolyMC/PolyMC";

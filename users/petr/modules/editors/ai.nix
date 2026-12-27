@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ inputs, pkgs, ... }:
 
 let
   systemPrompt = ''
@@ -14,6 +14,14 @@ let
   '';
 in
 {
+  # imports = [
+  #   inputs.omp.homeManagerModules.default
+  # ];
+  # programs.omp = {
+  #   enable = true;
+  #   settings.startup.quiet = true;
+  # };
+
   programs.antigravity-cli = {
     enable = true;
     enableMcpIntegration = true;
